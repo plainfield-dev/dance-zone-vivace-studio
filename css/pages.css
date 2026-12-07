@@ -1714,7 +1714,26 @@
 .map-card img,
 .map-card svg {
   width: 100%;
+  height: auto;
+  display: block;
   border-radius: var(--radius-sm);
+}
+
+/* Keep the inline SVG map vector-sharp on Retina/iPhone: no persistent
+   compositing layer (will-change) that would rasterize it at low resolution. */
+.js-ready .map-card[data-reveal] {
+  will-change: auto;
+}
+
+.map-card svg text {
+  text-rendering: geometricPrecision;
+}
+
+@media (min-width: 640px) {
+  .map-card svg {
+    max-width: 460px;
+    margin-inline: auto;
+  }
 }
 
 .route {
