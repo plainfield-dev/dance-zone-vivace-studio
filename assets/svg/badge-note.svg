@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#e8d8a8"/>
+      <stop offset="0.5" stop-color="#b89852"/>
+      <stop offset="1" stop-color="#d8b578"/>
+    </linearGradient>
+  </defs>
+  <circle cx="50" cy="50" r="48" fill="#fff"/>
+  <circle cx="50" cy="50" r="44.5" fill="none" stroke="#d8c99f" stroke-width="1.2"/>
+  <g fill="url(#g)">
+    <!-- beamed pair of eighth notes -->
+    <ellipse cx="37" cy="65" rx="8.2" ry="6" transform="rotate(-20 37 65)"/>
+    <ellipse cx="62" cy="59" rx="8.2" ry="6" transform="rotate(-20 62 59)"/>
+    <rect x="43.4" y="30" width="2.8" height="34" rx="1.2"/>
+    <rect x="68.4" y="24" width="2.8" height="34" rx="1.2"/>
+    <path d="M43.4 30 L71.2 22.5 L71.2 31 L43.4 38.5 Z"/>
+    <!-- sparkles -->
+    <path d="M24 33 l1.6 4 4 1.6 -4 1.6 -1.6 4 -1.6 -4 -4 -1.6 4 -1.6z" opacity=".85"/>
+    <path d="M78 70 l1.1 2.8 2.8 1.1 -2.8 1.1 -1.1 2.8 -1.1 -2.8 -2.8 -1.1 2.8 -1.1z" opacity=".85"/>
+  </g>
+</svg>

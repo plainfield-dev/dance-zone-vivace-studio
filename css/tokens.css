@@ -1,0 +1,101 @@
+/* ==========================================================================
+   Design Tokens — Dance zone VIVACE / Style C Renewed
+   Mortex Gray × Silver × Botanical Green × Dusty Rose × Champagne × Soft Silver × Zen Maru Gothic
+   ========================================================================== */
+
+:root {
+  color-scheme: only light;
+  /* Surface — Bright White, Warm Mist, Soft Silver */
+  --bg-white: #eceef0;
+  --bg-mist: #f1f2f3;
+  --bg-blush: #f1eeee;
+  --bg-silver: #e3e5e7;
+  --bg-mortex: #9a9ea2;
+  --bg-mortex-deep: #32363a;
+  --bg-mortex-ink: #24272a;
+
+  /* Ink */
+  --ink-primary: #262423;
+  --ink-secondary: #484543;
+  --ink-muted: #55504d;
+  --ink-on-dark: #ffffff;
+  --ink-on-dark-soft: #eae7e4;
+
+  /* Accent — Style B Botanical Green & Flower Rose (AA on white / on dark) */
+  --accent-leaf: #365649;
+  --accent-leaf-hover: #2a443a;
+  --accent-leaf-light: #a9bdb2;
+  --accent-flower: #86394f;
+  --accent-flower-hover: #6f2e41;
+  --accent-flower-light: #d3a9b3;
+  --accent-flower-soft: #f4eced;
+  --accent-sun: #d8bf84;
+  --accent-champagne: #cdbb8c;
+
+  /* Surface ink — swapped by .mist */
+  --surface-ink: #ffffff;
+  --surface-ink-soft: #eae7e4;
+  --surface-line: rgba(255, 255, 255, 0.24);
+  --surface-card: rgba(255, 255, 255, 0.12);
+
+  --line-subtle: rgba(38, 36, 35, 0.12);
+  --line-strong: rgba(38, 36, 35, 0.28);
+  --line-on-dark: rgba(255, 255, 255, 0.22);
+
+  --grad-silver: linear-gradient(105deg, #9a9da0 0%, #eceef0 24%, #ffffff 42%, #b5b9bc 64%, #eaeced 84%, #8f9397 100%);
+  --grad-leaf: linear-gradient(135deg, #2e4a3e, #476a59);
+  --grad-flower: linear-gradient(135deg, #86394f, #a9697b);
+  --grad-champagne: linear-gradient(105deg, #a98f55 0%, #e6dab6 30%, #b9a98f 62%, #d4bd88 88%, #a98f55 100%);
+
+  /* Typography — Unified Zen Maru Gothic for headings & body */
+  --font-jp: "Zen Maru Gothic", "Hiragino Maru Gothic ProN", "Noto Sans JP", sans-serif;
+  --font-body: "Zen Maru Gothic", "Hiragino Maru Gothic ProN", "Noto Sans JP", sans-serif;
+  --font-en: "Cormorant Garamond", "Cormorant", Georgia, "Times New Roman", serif;
+
+  /* Fluid Type Scale — body never below 17px (readers aged 50–70) */
+  --text-xs: 0.875rem;
+  --text-sm: 0.9375rem;
+  --text-base: clamp(1.0625rem, 1.03rem + 0.15vw, 1.125rem);
+  --text-lead: clamp(1.125rem, 1.06rem + 0.35vw, 1.32rem);
+  --text-h3: clamp(1.25rem, 1.14rem + 0.55vw, 1.6rem);
+  --text-h2: clamp(1.75rem, 1.38rem + 1.8vw, 2.75rem);
+  --text-h1: clamp(2.4rem, 1.65rem + 4vw, 4.5rem);
+  --text-display-en: clamp(2.8rem, 1.4rem + 5.5vw, 6.5rem);
+
+  /* Layout & Spacing — Generous rounded corners (Style B warmth) */
+  --container-max: 1200px;
+  --container-narrow: 880px;
+  --gutter: clamp(20px, 5.5vw, 72px);
+  --section-pad-y: clamp(80px, 11vw, 152px);
+  --header-height: 76px;
+  --radius-sm: 16px;
+  --radius-md: 26px;
+  --radius-lg: 40px;
+
+  /* Motion */
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-bounce: cubic-bezier(0.28, 0.9, 0.3, 1.06);
+  --duration-fast: 0.4s;
+  --duration-base: 0.95s;
+  --duration-slow: 1.5s;
+  --beat: 1.1s;
+
+  /* Elevation — Soft warm shadow */
+  --shadow-soft: 0 18px 46px rgba(44, 38, 35, 0.09);
+  --shadow-lift: 0 26px 64px rgba(44, 38, 35, 0.16);
+
+  /* Z-index scale */
+  --z-base: 1;
+  --z-petals: 40;
+  --z-progress: 95;
+  --z-header: 100;
+  --z-floating: 150;
+  --z-drawer: 200;
+  --z-skip: 400;
+}
+
+@media (max-width: 768px) {
+  :root {
+    --header-height: 64px;
+  }
+}

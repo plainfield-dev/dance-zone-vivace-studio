@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" style="display:none">
+  <symbol id="flower" viewBox="0 0 100 100">
+    <g fill="currentColor">
+      <ellipse cx="50" cy="24" rx="12" ry="22"/>
+      <ellipse cx="50" cy="24" rx="12" ry="22" transform="rotate(72 50 50)"/>
+      <ellipse cx="50" cy="24" rx="12" ry="22" transform="rotate(144 50 50)"/>
+      <ellipse cx="50" cy="24" rx="12" ry="22" transform="rotate(216 50 50)"/>
+      <ellipse cx="50" cy="24" rx="12" ry="22" transform="rotate(288 50 50)"/>
+    </g>
+    <circle cx="50" cy="50" r="9" fill="#d8bf84"/>
+  </symbol>
+  <symbol id="leaf" viewBox="0 0 100 100">
+    <path d="M12 88 C 8 40 40 8 90 10 C 92 58 62 90 12 88 Z" fill="currentColor"/>
+    <path d="M14 86 C 36 60 58 38 84 16" fill="none" stroke="#ffffff" stroke-opacity=".55" stroke-width="3" stroke-linecap="round"/>
+  </symbol>
+  <symbol id="sparkle" viewBox="0 0 100 100">
+    <path d="M50 4 C 54 34 66 46 96 50 C 66 54 54 66 50 96 C 46 66 34 54 4 50 C 34 46 46 34 50 4 Z" fill="currentColor"/>
+  </symbol>
+  <symbol id="note" viewBox="0 0 100 100">
+    <path d="M38 14 L82 6 V66 A15 12 0 1 1 72 56 V26 L48 31 V76 A15 12 0 1 1 38 66 Z" fill="currentColor"/>
+  </symbol>
+</svg>
