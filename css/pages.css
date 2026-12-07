@@ -1914,11 +1914,11 @@ img.flower-cut {
 
 /* ---------- Monthly calendar (fully rounded) ---------- */
 .cal {
-  --cal-closed: #8a9096;
+  --cal-closed: #686e75;
   --cal-gp: #365649;
   --cal-ls: #dcc78f;
   --cal-event: #c9a0ab;
-  --cal-short: #6f8ea0;
+  --cal-short: #4f6d7d;
 }
 
 .cal-tabs {
